@@ -1,0 +1,62 @@
+﻿@{
+    ViewData["Title"] = "Mina uppgifter";
+}
+
+<h1>Mina uppgifter</h1>
+
+<p>Här ser du alla dina uppgifter, sorterade efter deadline.</p>
+
+<div class="dashboard">
+<section class="task-section">
+    <h2>Kommande uppgifter</h2>
+
+    <ul class="task-list">
+
+        <li class="task-item">
+            <div class="task-info">
+                <h3>Inlämning: projektidé</h3>
+                <p>Webbutveckling · Pågår</p>
+            </div>
+            <time datetime="2026-12-02">2 dec</time>
+        </li>
+
+        <li class="task-item">
+            <div class="task-info">
+                <h3>UX-spec med wireframe</h3>
+                <p>Webbutveckling · Ej påbörjad</p>
+            </div>
+            <time datetime="2026-12-04">4 dec</time>
+        </li>
+
+        <li class="task-item">
+            <div class="task-info">
+                <h3>Riskanalys – inlämning 2</h3>
+                <p>Informationssäkerhet · Pågår</p>
+            </div>
+            <time datetime="2026-12-06">6 dec</time>
+        </li>
+
+        <li class="task-item">
+            <div class="task-info">
+                <h3>Utkast HTML och CSS</h3>
+                <p>Webbutveckling · Ej påbörjad</p>
+            </div>
+            <time datetime="2026-12-13">13 dec</time>
+        </li>
+
+    </ul>
+</section>
+
+<section class="timer-section">
+    <h2>Studietimer – 25 min fokus</h2>
+
+    <p id="timer">25:00</p>
+
+    <div class="timer-buttons">
+        <button type="button" id="start-button">Starta</button>
+        <button type="button" id="reset-button">Återställ</button>
+    </div>
+
+    <p>Starta räknar ner · Återställ börjar om från 25:00.</p>
+</section>
+</div>
